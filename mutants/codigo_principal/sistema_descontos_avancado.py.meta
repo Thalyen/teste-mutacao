@@ -1,0 +1,12 @@
+{
+    "exit_code_by_key": {
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_1": 1,
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_2": 1,
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_3": 0,
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_4": 0,
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_5": 1,
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_6": 1,
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2__mutmut_7": 1
+    },
+    "hash_by_function_name": {}
+}

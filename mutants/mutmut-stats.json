@@ -1,0 +1,27 @@
+{
+    "tests_by_mangled_function_name": {
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0": [
+            "tests/test_descontos_c0.py::test_desconto_aplicado_para_preco_alto"
+        ],
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1": [
+            "tests/test_descontos_c1.py::test_caminho_verdadeiro_com_desconto",
+            "tests/test_descontos_c1.py::test_caminho_falso_sem_desconto"
+        ],
+        "codigo_principal.sistema_descontos_avancado.x_calcular_desconto_c2": [
+            "tests/test_descontos_c2.py::test_condicao_preco_verdadeira_vip_falsa",
+            "tests/test_descontos_c2.py::test_condicao_preco_verdadeira_vip_verdadeira",
+            "tests/test_descontos_c2.py::test_condicao_preco_falsa_vip_verdadeira",
+            "tests/test_descontos_c2.py::test_condicao_preco_falsa_vip_falsa"
+        ]
+    },
+    "duration_by_test": {
+        "tests/test_descontos_c0.py::test_desconto_aplicado_para_preco_alto": 0.00018610699953569565,
+        "tests/test_descontos_c1.py::test_caminho_verdadeiro_com_desconto": 0.00015807500039954903,
+        "tests/test_descontos_c1.py::test_caminho_falso_sem_desconto": 0.00015704199995525414,
+        "tests/test_descontos_c2.py::test_condicao_preco_verdadeira_vip_falsa": 0.00012154700016253628,
+        "tests/test_descontos_c2.py::test_condicao_preco_falsa_vip_verdadeira": 0.00011784999969677301,
+        "tests/test_descontos_c2.py::test_condicao_preco_verdadeira_vip_verdadeira": 0.00011637700026767561,
+        "tests/test_descontos_c2.py::test_condicao_preco_falsa_vip_falsa": 0.00012120599967602175
+    },
+    "stats_time": 0.21384460299999997
+}

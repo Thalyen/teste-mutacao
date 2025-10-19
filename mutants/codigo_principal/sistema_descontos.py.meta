@@ -1,0 +1,17 @@
+{
+    "exit_code_by_key": {
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0__mutmut_1": 0,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0__mutmut_2": 0,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0__mutmut_3": 0,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0__mutmut_4": 1,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0__mutmut_5": 1,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c0__mutmut_6": 1,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1__mutmut_1": 1,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1__mutmut_2": 0,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1__mutmut_3": 0,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1__mutmut_4": 1,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1__mutmut_5": 1,
+        "codigo_principal.sistema_descontos.x_calcular_desconto_c1__mutmut_6": 1
+    },
+    "hash_by_function_name": {}
+}
